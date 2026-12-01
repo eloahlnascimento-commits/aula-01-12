@@ -1,0 +1,89 @@
+{
+  "usuarios": [
+    {
+      "id": "1",
+      "nome": "joão",
+      "email": "joao@email.com",
+      "senha": "2joão5"
+    },
+    {
+      "id": "2",
+      "nome": "Maria",
+      "email": "maria@email.com",
+      "senha": "Maria30"
+    },
+    {
+      "id": "iR_vYH7iHkk",
+      "nome": "Eloah laysa",
+      "email": "aeloah7@gmail",
+      "senha": "1234567"
+    },
+    {
+      "id": "06ZRaYObPxY",
+      "nome": "Eloah laysa",
+      "email": "aeloah7@gmail",
+      "senha": "1234567"
+    },
+    {
+      "id": "SFGiDgMmbnQ",
+      "nome": "Eloah laysa",
+      "email": "aeloah7@gmail",
+      "senha": "1234567"
+    },
+    {
+      "id": "yAPvFTUxb-Q",
+      "nome": "Eloah laysa",
+      "email": "aeloah7@gmail",
+      "senha": "1234567"
+    },
+    {
+      "id": "bP7Q3nxD5cw",
+      "nome": "Eloah laysa",
+      "email": "aeloah7@gmail",
+      "senha": "1234567"
+    },
+    {
+      "id": "YXiREmGfT34",
+      "nome": "Eloah laysa",
+      "email": "aeloah7@gmail",
+      "senha": "1234567"
+    },
+    {
+      "id": "V1PM-LA_3tA",
+      "nome": "Eloah laysa",
+      "email": "aeloah7@gmail",
+      "senha": "1234567"
+    },
+    {
+      "id": "tC8bTdkf7Pc",
+      "nome": "Eloah laysa",
+      "email": "aeloah7@gmail",
+      "senha": "1234567"
+    },
+    {
+      "id": "-iSjlS-x3uk",
+      "nome": "Eloah laysa",
+      "email": "aeloah7@gmail",
+      "senha": "1234567"
+    },
+    {
+      "id": "oyO-gU-LRxk",
+      "nome": "Eloah laysa",
+      "email": "aeloah7@gmail",
+      "senha": "1234567"
+    },
+    {
+      "id": "5-ZR2ls9PC8",
+      "nome": "Eloah laysa",
+      "email": "aeloah7@gmail",
+      "senha": "1234567"
+    },
+    {
+      "id": "zxisi-_hyLo",
+      "nome": "Eloah Laysa",
+      "email": "aeloah7@gmail.com",
+      "senha": "1234567"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
